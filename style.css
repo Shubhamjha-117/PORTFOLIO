@@ -1,0 +1,331 @@
+*{
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+body,html{
+    width: 100%;
+    height: 100%;
+    line-height: 1.6;
+    font-family: 'Poppins',sans-serif;
+    background-color:rgb(2, 2, 39);
+    color: white;
+    scroll-behavior: smooth;
+}
+header{
+    background-color: rgb(3, 3, 32);
+    box-shadow: 0 2px 10px rgba(0,0,0,0.4);
+    padding:1rem 0;
+    
+
+
+}
+
+section{
+    width: 80%;
+    margin: 60px auto;
+    padding: 20px;
+}
+
+nav{
+    justify-content: space-between;
+    align-items: center;
+    display: flex;
+    height: 70px;
+    margin:auto;
+    width: 90%;
+}
+nav ul{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+
+nav ul li a{
+    text-decoration: underline;
+    color: white;
+    font-weight: bold;
+
+}
+nav ul  li a:hover{
+    color:purple;
+    transition: 0.3s;
+    text-decoration: underline;
+}
+nav ul li{
+    margin: 0px ;
+    font-size: 18px;
+    font-weight: 500;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+    
+
+.left{
+    
+    font-size: 1.5rem;
+    font-weight: 500;
+    color: white;
+
+}
+
+#main{
+    height: 100%;
+    width: 100%;
+}
+.firstSection{
+    display: flex;
+    justify-content:space-around;
+    margin-top: 80px;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 2rem;
+
+}
+
+.leftSection {
+    flex: 1;
+    min-width: 300px;
+    
+
+}
+
+
+span{
+    color:rgb(182, 65, 255);
+    font-weight: 700;
+}
+
+.leftSection p{
+    margin: 20px 0px;
+    font-size: 2rem;
+    font-weight: 600;
+}
+
+.rightSection{
+    flex: 1;
+    text-align: center;
+
+}
+.rightSection img{
+    max-width: 350px;
+    width: 80%;
+    display: block;
+    margin: 0 auto;
+    border-radius: 12px;
+    box-shadow: 0 0 25px rgba(182, 65,255,0.3);
+    transition:transform 0.3s ease;
+    
+    
+}
+
+.rightSection img :hover{
+    transform: scale(1.05);
+}
+#About{
+    background-color: rgb(3, 3, 45);
+    border-radius: 16px;
+    padding: 40px;
+    box-shadow: 0 0 15px rgba(182, 65,255,0.2);
+}
+
+#About h2{
+    text-align: center;
+    color: rgb(182, 65, 255);
+    margin-bottom: 20px;
+    font-size: 2rem;
+}
+#About p{
+    text-align: justify;
+    margin-bottom: 15px;
+
+}
+
+#Contact{
+    text-align: center;
+}
+
+#Contact h2{
+    color: rgb(182, 65, 255)
+    
+} 
+#Contact a{
+    color: rgb(182, 65, 255);
+    text-decoration: none;
+    transform: color 0.3s ease;
+
+}
+
+#contact a:hover{
+    color: white;
+    text-decoration: underline;
+
+}
+
+@media (max-width:768px){
+    nav{
+        flex-direction: column;
+        height: auto;
+        padding: 1rem 0;
+        
+
+    }
+    .right ul{
+        flex-direction: column;
+        gap: 10px;
+        margin-top: 10px;
+    }
+
+    .firstSection{
+        flex-direction: column;
+        text-align: center;
+
+    }
+
+    .leftSection p{
+         font-size: 1.5rem;
+    }
+
+    .rightSection img{
+        width: 90%;
+    }
+}
+
+
+@media (max-width:400px){
+    .left{
+        font-size: 1.2rem;
+    }
+
+
+    #Home,#About,#contact{
+        width: 90%;
+        padding: 20px;
+    }
+}
+
+body{
+    background-color: #0a0a1a;
+    background-image:linear-gradient(0deg , rgba(255,255,255,0.05) 1px, transparent 1px),
+                     linear-gradient(90deg , rgba(255,255,255,0.05) 1px, transparent 1px);
+    background-size: 50px 50px;
+}
+
+.card h2,education-section h2{
+    font-size: 2rem;
+    margin-bottom: 1.5rem;
+    color: #ffffff;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    letter-spacing: 1px;
+
+}
+
+.grid{
+    display: grid;
+    grid-template-columns: repeat(auto-fit,minmax(150px, 1fr));
+    gap: 1rem;
+}
+
+.card{
+    background-color: rgba(255, 255, 255, 0.05);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    border-radius: 12px;
+    text-align: center;
+    padding: 15px;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+
+
+
+}
+
+.card  :hover{
+    transform: translate(-5px);
+    border-color: #00bfff;
+    box-shadow: 0 0 15px rgba(0, 191, 255, 0.3);
+
+}
+
+
+.education-section{
+    margin-top: 4rem;
+
+}
+.card{
+    background-color: rgba(255, 255, 255, 0.05);
+    border:1px solid rgba(255, 255,255, 0.1) ;
+    border-radius: 14px;
+    padding: 1.2rem;
+    margin: bottom 1.5rem; 
+    transition: all 0.3s ease;
+
+}
+
+.card :hover{
+    border-color: #00bfff;
+    box-shadow: 0 0 15px rgba(0, 191, 255, 0.3);
+
+}
+
+.card h3{
+    font-size: 1.3rem;
+    color: #ffffff;
+
+}
+
+.card .year{
+    color: #00bfff;
+    font-weight: 500;
+    margin-bottom: 0.3rem;
+
+}
+.card p{
+    color: #cccccc;
+    margin-bottom: 0.3rem;
+    font-size: 0.95rem;
+}
+
+@media(max-width:600px){
+    .grid{
+        grid-template-columns: 1fr 1fr;
+    }
+    .skills h2,.education-section h2{
+        font-size: 1.5rem;
+    }
+}
+footer {
+  background-color: rgb(3, 3, 32);
+  color: white;
+  text-align: center;
+  padding: 20px 0;
+  margin-top: 50px;
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+footer .social-links {
+  margin: 10px 0;
+}
+
+footer .social-links a {
+  color: purple;
+  text-decoration: none;
+  font-weight: 600;
+  margin: 0 15px;
+  transition: color 0.3s ease;
+}
+
+footer .social-links a:hover {
+  color: cyan;
+  text-decoration: underline;
+}
+
+footer .copyright {
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.7);
+}
